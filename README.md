@@ -119,3 +119,4 @@ Contoh hasil terjemahan saat mod aktif:
 - Nama karakter, Persona, Arcana, dan skill tidak diterjemahkan (disengaja).
 - Mod ini **tidak** mengubah file game asli dan **tidak** mendistribusikan aset game,
   hanya data terjemahan. Aman digunakan dan mudah di-uninstall (nonaktifkan atau hapus foldernya).
+
